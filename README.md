@@ -40,6 +40,10 @@ export DOCKER_GID="$(getent group docker | cut -d: -f3)"   # required, not 0
 docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
 ```
 
+### Back up the local workspace
+
+Use the [workspace snapshot guide](docs/workspace-backup.md) to make a verified, no-overwrite SQLite backup and rehearse from a separate copy.
+
 ## Doctor（失敗したら）
 
 ```bash
