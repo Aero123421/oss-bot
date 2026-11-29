@@ -40,6 +40,10 @@ export DOCKER_GID="$(getent group docker | cut -d: -f3)"   # 必須、0 不可
 docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
 ```
 
+### ローカルワークスペースのバックアップ
+
+SQLite の検証付きスナップショットを上書きなしで保存し、別ファイルで復旧を確認できます。[バックアップ手順](docs/workspace-backup.md)を参照してください。
+
 ## Doctor（失敗したら）
 
 ```bash

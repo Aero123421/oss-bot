@@ -11,7 +11,8 @@
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
     "doctor": "tsx scripts/doctor.ts",
-    "doctor:ci": "tsx scripts/doctor.ts --ci --strict"
+    "doctor:ci": "tsx scripts/doctor.ts --ci --strict",
+    "workspace:backup": "node dist/cli/workspaceBackup.js"
   },
   "dependencies": {
     "better-sqlite3": "^11.8.1",
